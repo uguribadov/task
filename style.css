@@ -121,63 +121,29 @@ box-shadow:0 4px 12px rgba(0,0,0,0.2);
         justify-content: center;
         margin-top: 10px;
         gap: 100px;
-    .photo-1,
-.photo-2,
-.photo-3{
-width:300px;
-height:400px;
-background-size:cover;
-background-position:center;
-border-radius:20px;
-position:relative;
-overflow:hidden;
-transition:transform 0.6s cubic-bezier(.4,0,.2,1),
-box-shadow 0.6s cubic-bezier(.4,0,.2,1),
-filter 0.6s ease;
-box-shadow:0 10px 30px rgba(0,0,0,0.15);
-cursor:pointer;
-}
-
-/* Şəkillər */
-.photo-1{
-background-image:url(https://m.media-amazon.com/images/I/614MgZvNgSL._AC_UF894%2C1000_QL80_.jpg);
-}
-
-.photo-2{
-background-image:url(https://images.openai.com/static-rsc-3/ueywLmA4tWnF2-rDArLFqOs5Xa4G0KHr300HUO0cLPZJhQLeUeyI93Ir9LHBohrPVR85gk17tOM-ehDrn-qqmlF6scFcQNfEOM_JWcH_NB4?purpose=fullsize&v=1);
-}
-
-.photo-3{
-background-image:url(https://images.openai.com/static-rsc-3/v45PjDt7ZQL3G-bD5kBCbrDEZuG5852_jJOEUcAc8nVSTcK_A9cclZNSY2EZn-VNjoz1REOoRARqbNoSj8kyUxHdGfQNBDc9xsHcEz9rxSs?purpose=fullsize&v=1);
-}
-
-/* Overlay (premium effekt) */
-.photo-1::before,
-.photo-2::before,
-.photo-3::before{
-content:"";
-position:absolute;
-inset:0;
-background:linear-gradient(to top, rgba(0,0,0,0.35), transparent 60%);
-opacity:0.7;
-transition:opacity 0.6s ease;
-}
-
-/* Hover efekti */
-.photo-1:hover,
-.photo-2:hover,
-.photo-3:hover{
-transform:translateY(-10px) scale(1.05);
-box-shadow:0 25px 60px rgba(0,0,0,0.25);
-filter:brightness(1.05);
-}
-
-.photo-1:hover::before,
-.photo-2:hover::before,
-.photo-3:hover::before{
-opacity:0.4;
-}
-
+    .photo-1{
+        width: 300px;
+        height: 400px;
+        background-image: url(https://m.media-amazon.com/images/I/614MgZvNgSL._AC_UF894%2C1000_QL80_.jpg);
+        background-size: cover;
+        background-position: center;
+        border-top-left-radius: 20px;
+    }
+    .photo-2{
+        width: 300px;
+        height: 400px;
+        background-image: url(https://images.openai.com/static-rsc-3/ueywLmA4tWnF2-rDArLFqOs5Xa4G0KHr300HUO0cLPZJhQLeUeyI93Ir9LHBohrPVR85gk17tOM-ehDrn-qqmlF6scFcQNfEOM_JWcH_NB4?purpose=fullsize&v=1);
+        background-size: cover;
+        background-position: center;
+    }
+    .photo-3{
+        width: 300px;
+        height: 400px;
+        background-image: url(https://images.openai.com/static-rsc-3/v45PjDt7ZQL3G-bD5kBCbrDEZuG5852_jJOEUcAc8nVSTcK_A9cclZNSY2EZn-VNjoz1REOoRARqbNoSj8kyUxHdGfQNBDc9xsHcEz9rxSs?purpose=fullsize&v=1);
+        background-size: cover;
+        background-position: center;
+        border-bottom-right-radius: 20px;
+    }
     }
 }
 
