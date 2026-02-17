@@ -38,8 +38,8 @@ body::selection{
 }
 .discover{
     width: 100%;
-    height: 500px;
-    background-image: url(https://images.openai.com/thumbnails/url/RV2cfHicu5meUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw6qijJ1s8j31o3PyM8uM7ZICynO8A9PyvCOCMrKdksqS6w0NyhLKjdPyUxPVyu2NTQAABgJJbM);
+    height: 900px;
+    background-image: url(https://fthmb.tqn.com/CWzTYd1SXFRw5AY8NT-A7JpkbSc%3D/1592x1066/filters%3Afill%28auto%2C1%29/Contemporary-black-and-gray-living-room-58a0a1885f9b58819cd45019.png);
     background-repeat: no-repeat;
     background-size: cover;
     position: relative;
@@ -50,7 +50,7 @@ body::selection{
     background-color: #E1E9F3;
     border-radius: 20px;
     position: absolute;
-    top: 100px;
+    top: 300px;
     right: 200px;
     padding: 10px;
     h1{
